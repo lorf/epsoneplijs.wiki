@@ -1,0 +1,1 @@
+This is Ubuntu/Debian packaging for [Epson EPL-5x00L/EPL-6x00L Printer Driver](http://sourceforge.net/projects/epsonepl/). The sources were imported from projects [CVS](http://sourceforge.net/p/epsonepl/code/).
