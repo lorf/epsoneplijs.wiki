@@ -14,6 +14,6 @@ See [[BuildingPackages]].
   [CVS](http://sourceforge.net/p/epsonepl/code/) MAIN branch.
 * patch-* - feature branches for generating quilt patches. patch-use-system-libs and patch-build
   are based on patches from [OpenSUSE package](https://build.opensuse.org/package/show/home:zhonghuaren/epsoneplijs).
-* ubuntu - branch for ubuntu packaging work, patches should be generated from "patch-*" branches
+* ubuntu - branch for ubuntu packaging work.
 
 Patches for packaging are generated from "patch-*" feature-branches. Ubuntu packaging is committed to and released from "ubuntu" branch.
